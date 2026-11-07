@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="پویا ایر؛ تورهای مسافرتی خارجی" />
+    <title>پویا ایر | تورهای مسافرتی</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="#home"
+          ><span class="plane">✈</span
+          ><span
+            >پویا<span class="gold">.air</span
+            ><small>تورهای مسافرتی پویا</small></span
+          ></a
+        ><button class="hamb" id="hamb">☰</button>
+        <nav id="nav">
+          <a href="#home">خانه</a><a href="#destinations">مقصدها</a
+          ><a href="#tours">تورهای مسافرتی</a
+          ><a href="#flights">اطلاعات پرواز</a><a href="#booking">رزرو تور</a
+          ><a href="#assistant">دستیار سفر</a>
+        </nav>
+        <a class="navbutton" href="#booking">درخواست رزرو</a>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+          <span class="kicker">با پویا ایر، جهان نزدیک‌تر از همیشه است</span>
+          <h1>مقصد بعدی تو،<br /><em>یک پرواز فاصله دارد</em></h1>
+          <p>
+            از پاریس و رم تا استانبول و توکیو؛ مقصد دلخواهت را انتخاب کن و برای
+            تجربه‌ای تازه آماده شو.
+          </p>
+          <div class="actions">
+            <a class="btn goldbtn" href="#tours">مشاهده تورها ←</a
+            ><a class="btn glassbtn" href="#destinations">کشف مقصدها</a>
+          </div>
+          <div class="hero-caption">✦ سفر خوب، با انتخاب درست آغاز می‌شود</div>
+        </div>
+        <div class="container hero-foot">
+          <span><b>۶</b> مقصد گردشگری</span><span><b>۲</b> کلاس پروازی</span
+          ><span><b>۲۴/۷</b> همراه سفر</span>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container service-row">
+          <div class="intro">
+            <span class="eyebrow">همراه سفر تو</span>
+            <h2>از انتخاب مقصد<br />تا <strong>فرود آرام</strong></h2>
+            <p>
+              پویا ایر خدمات برنامه‌ریزی سفر، معرفی مقصدها و راهنمای پرواز را در
+              یک صفحه گرد هم آورده است.
+            </p>
+          </div>
+          <article class="service">
+            <i>✈</i>
+            <h3>راهنمای پرواز</h3>
+            <p>آشنایی با کلاس‌های پروازی و مسیرها.</p>
+          </article>
+          <article class="service">
+            <i>⌖</i>
+            <h3>انتخاب مقصد</h3>
+            <p>شناخت شهرها و جاذبه‌های دیدنی.</p>
+          </article>
+          <article class="service">
+            <i>✧</i>
+            <h3>درخواست رزرو</h3>
+            <p>ثبت درخواست آزمایشی در سایت.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section pale" id="destinations">
+        <div class="container">
+          <div class="heading">
+            <div>
+              <span class="eyebrow">مقصدهای محبوب</span>
+              <h2>دنیا را <strong>کشف کن</strong></h2>
+            </div>
+            <p>
+              تصاویر هر مقصد به‌صورت فایل محلی همراه سایت ذخیره شده‌اند؛ برای
+              نمایش تصاویر اینترنت لازم نیست.
+            </p>
+          </div>
+          <div class="dest-grid">
+            <article class="dest">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Paris_view_from_Eiffel_Tower_1.jpg"
+                alt="برج ایفل در پاریس فرانسه"
+              />
+              <div>
+                <small>🇫🇷 فرانسه</small>
+                <h3>پاریس</h3>
+                <p>برج ایفل و شهر هنر</p>
+                <a href="#tours" data-country="فرانسه">مشاهده تور ←</a>
+              </div>
+            </article>
+            <article class="dest">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum,_Rome,_Italy.jpg"
+                alt="کولوسئوم در رم ایتالیا"
+              />
+              <div>
+                <small>🇮🇹 ایتالیا</small>
+                <h3>رم</h3>
+                <p>کولوسئوم و تاریخ باستان</p>
+                <a href="#tours" data-country="ایتالیا">مشاهده تور ←</a>
+              </div>
+            </article>
+            <article class="dest">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Hagia_Sophia.jpg"
+                alt="ایاصوفیه و مسجد آبی در استانبول ترکیه"
+              />
+              <div>
+                <small>🇹🇷 ترکیه</small>
+                <h3>استانبول</h3>
+                <p>ایاصوفیه و تنگه بسفر</p>
+                <a href="#tours" data-country="ترکیه">مشاهده تور ←</a>
+              </div>
+            </article>
+            <article class="dest">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Dubai_Skyline_2016.jpg"
+                alt="برج خلیفه در دبی امارات"
+              />
+              <div>
+                <small>🇦🇪 امارات</small>
+                <h3>دبی</h3>
+                <p>برج خلیفه و شهر مدرن</p>
+                <a href="#tours" data-country="امارات">مشاهده تور ←</a>
+              </div>
+            </article>
+            <article class="dest">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_Skyline.jpg"
+                alt="برج توکیو و کوه فوجی در ژاپن"
+              />
+              <div>
+                <small>🇯🇵 ژاپن</small>
+                <h3>توکیو</h3>
+                <p>فناوری و فرهنگ ژاپنی</p>
+                <a href="#tours" data-country="ژاپن">مشاهده تور ←</a>
+              </div>
+            </article>
+            <article class="dest">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Wat_arun_bangkok.jpg"
+                alt="معبد وات آرون در بانکوک تایلند"
+              />
+              <div>
+                <small>🇹🇭 تایلند</small>
+                <h3>بانکوک</h3>
+                <p>معبد وات آرون و رودخانه</p>
+                <a href="#tours" data-country="تایلند">مشاهده تور ←</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="tours">
+        <div class="container">
+          <div class="heading">
+            <div>
+              <span class="eyebrow">پیشنهادهای پویا ایر</span>
+              <h2>تورهای <strong>مسافرتی</strong></h2>
+            </div>
+            <p>قیمت‌ها و اطلاعات این نسخه فقط نمونه آموزشی هستند.</p>
+          </div>
+          <div class="tour-grid">
+            <article class="tour" data-country="فرانسه">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Paris_view_from_Eiffel_Tower_1.jpg"
+                alt="تور پاریس فرانسه"
+              />
+              <div class="tourbody">
+                <span>اروپا</span>
+                <h3>تور پاریس، فرانسه</h3>
+                <p>۶ شب و ۷ روز · پرواز اکونومی</p>
+                <div>
+                  <b>از ۸۹ میلیون تومان</b
+                  ><button data-detail="پاریس، فرانسه">جزئیات تور</button>
+                </div>
+              </div>
+            </article>
+            <article class="tour" data-country="ایتالیا">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum,_Rome,_Italy.jpg"
+                alt="تور رم ایتالیا"
+              />
+              <div class="tourbody">
+                <span>اروپا</span>
+                <h3>تور رم، ایتالیا</h3>
+                <p>۵ شب و ۶ روز · پرواز اکونومی</p>
+                <div>
+                  <b>از ۸۲ میلیون تومان</b
+                  ><button data-detail="رم، ایتالیا">جزئیات تور</button>
+                </div>
+              </div>
+            </article>
+            <article class="tour" data-country="ترکیه">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Hagia_Sophia.jpg"
+                alt="تور استانبول ترکیه"
+              />
+              <div class="tourbody">
+                <span>آسیای غربی</span>
+                <h3>تور استانبول، ترکیه</h3>
+                <p>۴ شب و ۵ روز · پرواز اکونومی</p>
+                <div>
+                  <b>از ۲۸ میلیون تومان</b
+                  ><button data-detail="استانبول، ترکیه">جزئیات تور</button>
+                </div>
+              </div>
+            </article>
+            <article class="tour" data-country="امارات">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Dubai_Skyline_2016.jpg"
+                alt="تور دبی امارات"
+              />
+              <div class="tourbody">
+                <span>خاورمیانه</span>
+                <h3>تور دبی، امارات</h3>
+                <p>۳ شب و ۴ روز · پرواز اکونومی</p>
+                <div>
+                  <b>از ۳۵ میلیون تومان</b
+                  ><button data-detail="دبی، امارات">جزئیات تور</button>
+                </div>
+              </div>
+            </article>
+            <article class="tour" data-country="ژاپن">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_Skyline.jpg"
+                alt="تور توکیو ژاپن"
+              />
+              <div class="tourbody">
+                <span>شرق آسیا</span>
+                <h3>تور توکیو، ژاپن</h3>
+                <p>۷ شب و ۸ روز · پرواز اکونومی</p>
+                <div>
+                  <b>از ۱۱۵ میلیون تومان</b
+                  ><button data-detail="توکیو، ژاپن">جزئیات تور</button>
+                </div>
+              </div>
+            </article>
+            <article class="tour" data-country="تایلند">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Wat_arun_bangkok.jpg"
+                alt="تور بانکوک تایلند"
+              />
+              <div class="tourbody">
+                <span>جنوب شرق آسیا</span>
+                <h3>تور بانکوک، تایلند</h3>
+                <p>۶ شب و ۷ روز · پرواز اکونومی</p>
+                <div>
+                  <b>از ۵۴ میلیون تومان</b
+                  ><button data-detail="بانکوک، تایلند">جزئیات تور</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="note">
+            * قیمت‌ها و مدت اقامت نمونه‌اند و نرخ واقعی فروش نیستند.
+          </p>
+        </div>
+      </section>
+      <section class="section pale" id="flights">
+        <div class="container flight-layout">
+          <div>
+            <span class="eyebrow">راهنمای سفر هوایی</span>
+            <h2>پرواز مناسب،<br /><strong>آغاز سفر خوب</strong></h2>
+            <p>
+              نوع پرواز و فرودگاه مقصد را پیش از سفر بررسی کن. زمان پرواز بسته
+              به مسیر و توقف‌های احتمالی تغییر می‌کند.
+            </p>
+          </div>
+          <div class="flight-cards">
+            <article>
+              <i>♧</i>
+              <h3>اکونومی</h3>
+              <p>انتخاب اقتصادی با خدمات استاندارد.</p>
+            </article>
+            <article>
+              <i>✧</i>
+              <h3>بیزینس</h3>
+              <p>فضای بیشتر و خدمات ویژه‌تر.</p>
+            </article>
+            <article>
+              <i>⌖</i>
+              <h3>اطلاعات فرودگاه</h3>
+              <p>مبدأ نمونه: فرودگاه بین‌المللی امام خمینی تهران.</p>
+            </article>
+            <article>
+              <i>◷</i>
+              <h3>مدت تقریبی پرواز</h3>
+              <p>برای اطلاع دقیق، برنامه شرکت هواپیمایی را بررسی کن.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section booking" id="booking">
+        <div class="container booking-layout">
+          <div>
+            <span class="eyebrow light">قدم اول سفر</span>
+            <h2>سفر بعدی‌ات را<br /><strong>برنامه‌ریزی کن</strong></h2>
+            <p>
+              فرم را تکمیل کن تا پیام ثبت درخواست آزمایشی را ببینی. اطلاعات به
+              سرور ارسال نمی‌شود.
+            </p>
+            <p class="check">✓ بدون پرداخت آنلاین در نسخه نمایشی</p>
+            <p class="check">✓ انتخاب از میان شش مقصد</p>
+          </div>
+          <form id="bookingForm" class="form" novalidate>
+            <h3>فرم درخواست رزرو</h3>
+            <label
+              >نام و نام خانوادگی<input
+                id="name"
+                placeholder="نام کامل"
+                required /></label
+            ><label
+              >شماره تماس<input
+                id="phone"
+                type="tel"
+                placeholder="شماره تماس"
+                required
+            /></label>
+            <div class="two">
+              <label
+                >مقصد<select id="destination" required>
+                  <option value="">انتخاب مقصد</option>
+                  <option>فرانسه</option>
+                  <option>ایتالیا</option>
+                  <option>ترکیه</option>
+                  <option>امارات</option>
+                  <option>ژاپن</option>
+                  <option>تایلند</option>
+                </select></label
+              ><label
+                >تعداد مسافران<input
+                  id="people"
+                  type="number"
+                  min="1"
+                  max="9"
+                  value="1"
+              /></label>
+            </div>
+            <label
+              >تاریخ پیشنهادی سفر<input id="date" type="date" required /></label
+            ><button class="btn bluebtn">ثبت درخواست ←</button>
+            <p id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+      <section class="section pale" id="assistant">
+        <div class="container assistant-layout">
+          <div>
+            <span class="eyebrow">همراه سفر تو</span>
+            <h2>دستیار <strong>پیشنهاد سفر</strong></h2>
+            <p>سلیقه‌ات را بنویس تا بر اساس مقصدهای همین سایت پیشنهاد بگیری.</p>
+            <p class="note">
+              این نسخه نمایشی با JavaScript کار می‌کند و به هوش مصنوعی واقعی
+              متصل نیست.
+            </p>
+          </div>
+          <div class="chat">
+            <div class="chathead">
+              <b>✦ دستیار سفر پویا ایر</b><small>نسخه آزمایشی</small>
+            </div>
+            <div class="messages" id="messages">
+              <p class="bot">
+                سلام! چه سفری دوست داری؟ تاریخی، خرید و شهر مدرن یا طبیعت و
+                ساحل؟
+              </p>
+            </div>
+            <div class="quick">
+              <button data-prompt="من به تاریخ و معماری علاقه دارم">
+                تاریخی</button
+              ><button data-prompt="سفر مدرن و خرید می‌خواهم">
+                خرید و مدرن</button
+              ><button data-prompt="طبیعت و ساحل را دوست دارم">
+                طبیعت و ساحل
+              </button>
+            </div>
+            <form id="chatForm">
+              <input
+                id="chatInput"
+                placeholder="سلیقه سفرت را بنویس..."
+                aria-label="پیام به دستیار"
+              /><button>➤</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container foot">
+        <a class="logo" href="#home"
+          ><span class="plane">✈</span
+          ><span
+            >پویا<span class="gold">.air</span
+            ><small>تورهای مسافرتی پویا</small></span
+          ></a
+        >
+        <p>هر سفر، داستانی تازه برای زندگی است.</p>
+        <span>© ۲۰۲۶ پویا ایر · پروژه آموزشی</span>
+      </div>
+    </footer>
+    <dialog id="detailDialog">
+      <button id="closeDialog" class="close">×</button
+      ><span class="eyebrow">اطلاعات تور</span>
+      <h2 id="detailTitle"></h2>
+      <p id="detailText"></p>
+      <p class="note">اطلاعات و قیمت‌ها نمونه آموزشی هستند.</p>
+      <a class="btn bluebtn" href="#booking" id="goBooking"
+        >درخواست رزرو این تور</a
+      >
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>

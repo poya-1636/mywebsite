@@ -1,0 +1,1 @@
+document.querySelectorAll('.answers button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById('result');if(b.dataset.a==='yes'){r.textContent='آفرین! کلید اصلی هر رکورد را به‌صورت یکتا شناسایی می‌کند.';r.style.color='#168477'}else{r.textContent='این گزینه درست نیست؛ کلیدی را انتخاب کن که مقدار یکتا دارد.';r.style.color='#b8753c'}}));
